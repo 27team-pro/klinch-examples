@@ -1,0 +1,14 @@
+// Zed → Settings → Open Settings. Then Agent panel → Settings → Klinch: paste the key.
+{
+  "language_models": {
+    "openai_compatible": {
+      "Klinch": {
+        "api_url": "https://api.klinch.cloud/v1",
+        "available_models": [
+          { "name": "claude-sonnet-5-5", "max_tokens": 200000 },
+          { "name": "deepseek-v4-pro", "max_tokens": 128000 }
+        ]
+      }
+    }
+  }
+}

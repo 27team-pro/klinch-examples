@@ -1,0 +1,10 @@
+# ~/.codex/config.toml (Windows: C:\Users\<name>\.codex\config.toml)
+# Then set the key: export KLINCH_API_KEY="kl_live_your_key" and run codex.
+model = "gpt-6.2-sol"
+model_provider = "klinch"
+
+[model_providers.klinch]
+name = "Klinch"
+base_url = "https://api.klinch.cloud/v1"
+env_key = "KLINCH_API_KEY"
+wire_api = "responses"

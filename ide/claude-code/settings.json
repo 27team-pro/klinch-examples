@@ -1,0 +1,7 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.klinch.cloud",
+    "ANTHROPIC_AUTH_TOKEN": "kl_live_your_key",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-5"
+  }
+}

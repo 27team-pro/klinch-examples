@@ -1,0 +1,17 @@
+# ~/.continue/config.yaml
+name: Klinch
+version: 1.0.0
+schema: v1
+models:
+  - name: Klinch Claude Sonnet 5.5
+    provider: openai
+    model: claude-sonnet-5-5
+    apiBase: https://api.klinch.cloud/v1
+    apiKey: kl_live_your_key
+    roles: [chat, edit, apply]
+  - name: Klinch DeepSeek V4 Pro
+    provider: openai
+    model: deepseek-v4-pro
+    apiBase: https://api.klinch.cloud/v1
+    apiKey: kl_live_your_key
+    roles: [chat, edit, apply, autocomplete]
